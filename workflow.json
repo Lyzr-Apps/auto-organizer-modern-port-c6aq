@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "File List Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "file_organizer_agent",
+      "type": "Agent",
+      "label": "File Organizer Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Organization Plan",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "file_organizer_agent"
+    },
+    {
+      "source": "file_organizer_agent",
+      "target": "output_node"
+    }
+  ]
+}

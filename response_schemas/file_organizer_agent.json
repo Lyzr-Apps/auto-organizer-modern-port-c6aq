@@ -1,0 +1,15 @@
+{
+  "agent_name": "File Organizer Agent",
+  "agent_id": "699964a02361782dde9da38e",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "folders": "array of folder objects with name, path, fileCount, files",
+    "summary": "object with totalFiles, categories array, organizationDate"
+  },
+  "field_descriptions": {
+    "folders": "Array of folder objects. Each folder has: name (string), path (string), fileCount (number), files (array of file objects with originalName, targetPath, fileType, category, suggestedName)",
+    "summary": "Summary object with totalFiles (number), categories (array of {name, count}), organizationDate (string)"
+  }
+}

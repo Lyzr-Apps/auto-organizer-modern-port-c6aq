@@ -1,0 +1,72 @@
+{
+  "agent_name": "File Organizer Agent",
+  "agent_id": "699964a02361782dde9da38e",
+  "description": "Analyzes a list of file names and metadata provided by the user, classifies each file by type (PDF, Word, Excel, image, etc.), generates a logical folder hierarchy, and maps every file to its target location with optional rename suggestions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "folders": [
+      {
+        "name": "string",
+        "path": "string",
+        "fileCount": "number",
+        "files": [
+          {
+            "originalName": "string",
+            "targetPath": "string",
+            "fileType": "string",
+            "category": "string",
+            "suggestedName": "string"
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "totalFiles": "number",
+      "categories": [
+        {
+          "name": "string",
+          "count": "number"
+        }
+      ],
+      "organizationDate": "string"
+    }
+  },
+  "example_response": {
+    "folders": [
+      {
+        "name": "sample string",
+        "path": "sample string",
+        "fileCount": 0,
+        "files": [
+          {
+            "originalName": "sample string",
+            "targetPath": "sample string",
+            "fileType": "sample string",
+            "category": "sample string",
+            "suggestedName": "sample string"
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "totalFiles": 0,
+      "categories": [
+        {
+          "name": "sample string",
+          "count": 0
+        }
+      ],
+      "organizationDate": "sample string"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

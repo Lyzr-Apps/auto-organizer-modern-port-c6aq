@@ -1,0 +1,11 @@
+{
+  "agents": {
+    "file_organizer_agent": {
+      "agent_id": "699964a02361782dde9da38e",
+      "name": "File Organizer Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3
+    }
+  }
+}
